@@ -7,7 +7,7 @@
   <meta name="description" content="Твой первый шаг в мир книги «Звёздный дракон». Выбери облик и имя своего героя.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2365425f'/%3E%3Cpath d='m16 5 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z' fill='%23f6e5c7'/%3E%3C/svg%3E">
   <title>Твой герой · Звёздный дракон</title>
-  <link rel="stylesheet" href="assets/app.853b3878c368.css">
+  <link rel="stylesheet" href="assets/app.76d11e9316ff.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -116,6 +116,18 @@
           <p class="path-direction">Это путь к проверке порядков культа и его версии истории.</p>
         </a>
       </nav>
+      <section id="branch-statistics" class="branch-statistics" aria-labelledby="branch-stats-title" hidden>
+        <p class="stats-kicker">Твой выбор сделан</p>
+        <h3 id="branch-stats-title" tabindex="-1">Как выбрали читатели</h3>
+        <p id="branch-stats-status" class="branch-stats-status" role="status" aria-live="polite"></p>
+        <div id="branch-stats-rows" class="branch-stats-rows" hidden>
+          <div class="branch-result" data-result="crystal"><div class="branch-result-heading"><span>Происхождение кристалла<small class="your-branch" hidden>Твой путь</small></span><strong id="percentage-crystal"></strong></div><div class="branch-result-track" aria-hidden="true"><span id="bar-crystal"></span></div></div>
+          <div class="branch-result" data-result="victor"><div class="branch-result-heading"><span>Тайны Виктора<small class="your-branch" hidden>Твой путь</small></span><strong id="percentage-victor"></strong></div><div class="branch-result-track" aria-hidden="true"><span id="bar-victor"></span></div></div>
+          <div class="branch-result" data-result="tower"><div class="branch-result-heading"><span>Суть Башни света<small class="your-branch" hidden>Твой путь</small></span><strong id="percentage-tower"></strong></div><div class="branch-result-track" aria-hidden="true"><span id="bar-tower"></span></div></div>
+        </div>
+        <p id="branch-vote-total" class="branch-vote-total" hidden></p>
+        <button type="button" class="stats-refresh" id="branch-stats-refresh" hidden>Обновить статистику</button>
+      </section>
       <button type="button" class="primary review-continue" id="path-continue" hidden>Следующий этап<svg aria-hidden="true"><use href="#arrow"/></svg></button>
     </section>
     <section id="ending-screen" class="ending-screen" aria-labelledby="ending-title" hidden>
@@ -143,6 +155,6 @@
   </dialog>
   <button type="button" class="reset-app" id="reset-app" aria-label="Сбросить форму и начать заново" title="Сбросить форму"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Сброс</span></button>
   <div class="sr-only" role="status" id="global-status" aria-live="polite"></div>
-  <script defer src="assets/app.3382e5bfd79b.js"></script>
+  <script defer src="assets/app.6b6fb0fbc1ce.js"></script>
 </body>
 </html>
