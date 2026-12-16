@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2d5a5">
+  <meta name="description" content="Твой первый шаг в мир книги «Звёздный дракон». Выбери облик и имя своего героя.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2365425f'/%3E%3Cpath d='m16 5 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z' fill='%23f6e5c7'/%3E%3C/svg%3E">
+  <title>Твой герой · Звёздный дракон</title>
+  <link rel="stylesheet" href="assets/app.853b3878c368.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8Z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 5C9 3 5 3 2 4v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Zm0 0v15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="crystal" viewBox="0 0 24 30"><path d="m12 1 10 8v14l-10 6-10-6V9Zm0 0L7 11l5 18 5-18Zm-10 8 5 2h10l5-2M2 23l10-4 10 4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs></svg>
+  <main class="app">
+    <header class="brand" aria-label="Звёздный дракон, мир за страницами">
+      <div class="brand-identity"><svg class="brand-mark" viewBox="0 0 42 48" fill="none" aria-hidden="true"><path d="M30 7C15-1 2 14 6 29c3 13 19 18 29 8-11 5-22-3-20-14 1-7 6-10 11-11l-2 8 9-5-3-8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m31 25 1.8 4.7 4.7 1.8-4.7 1.8L31 38l-1.8-4.7-4.7-1.8 4.7-1.8Z" fill="currentColor"/></svg><div class="brand-title">Звёздный дракон<span>Мир за страницами</span></div></div>
+      <div class="glyph-balance" aria-label="Баланс: 150 глифов" title="150 глифов"><span class="glyph-symbol" aria-hidden="true">§</span><strong>150</strong></div>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-menu"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+    </header>
+    <section id="create-screen" aria-labelledby="create-title">
+      <div class="intro"><p class="chapter"><svg aria-hidden="true"><use href="#book"/></svg>Начало твоей истории</p><h1 id="create-title">Кем ты начнёшь<span>путешествие?</span></h1><p>Выбери облик и придумай имя.</p></div>
+      <form id="hero-form">
+        <fieldset><legend><span class="step" aria-hidden="true">1</span>Выбери облик</legend>
+          <div class="carousel" role="group" aria-roledescription="карусель" aria-label="Облики персонажа">
+            <button type="button" class="carousel-arrow" id="avatar-prev" aria-label="Предыдущий облик"><svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+          <div class="avatars" id="avatar-slides">
+            <label class="avatar" data-avatar="cloak"><input type="radio" name="avatar" value="cloak" required aria-label="В красном плаще"><span class="selection-dot" aria-hidden="true"><svg><use href="#check"/></svg></span><span class="avatar-art" aria-hidden="true"></span><span class="avatar-name">В красном плаще</span><span class="avatar-choice">Выбрать этот облик</span></label>
+            <label class="avatar" data-avatar="hat" hidden><input type="radio" name="avatar" value="hat" required aria-label="В звёздной шляпе"><span class="selection-dot" aria-hidden="true"><svg><use href="#check"/></svg></span><span class="avatar-art" aria-hidden="true"></span><span class="avatar-name">В звёздной шляпе</span><span class="avatar-choice">Выбрать этот облик</span></label>
+          </div>
+            <button type="button" class="carousel-arrow" id="avatar-next" aria-label="Следующий облик"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+          <div class="carousel-progress" aria-live="polite" aria-atomic="true"><span class="page-dot active" aria-hidden="true"></span><span id="avatar-count">1 из 2</span><span class="page-dot" aria-hidden="true"></span></div>
+        </fieldset>
+        <div class="name-field"><label class="field-label" for="hero-name"><span class="step" aria-hidden="true">2</span>Как тебя зовут?</label><div class="input-shell"><input id="hero-name" name="heroName" type="text" placeholder="Твоё имя в этой истории" maxlength="24" autocomplete="nickname" enterkeyhint="done" required aria-describedby="name-help"><svg class="quill" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20 18 6m-9 9c-1-7 6-13 12-12 1 6-5 13-12 12Zm5-5v5M3 21l4-1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p class="helper" id="name-help">Можно настоящее, можно придуманное. До 24 символов.</p></div>
+        <div class="action-space" aria-live="polite"><p class="ready-hint" id="ready-hint"><svg aria-hidden="true"><use href="#star"/></svg><span>Выбери облик и введи имя</span></p><button id="done" class="primary" type="submit" hidden>Готово<svg aria-hidden="true"><use href="#star"/></svg></button></div>
+      </form>
+      <p class="footer">Большая история начинается с тебя</p>
+    </section>
+    <section id="reading-map-screen" class="reading-map-screen" aria-labelledby="map-title" hidden>
+      <div class="reading-map-intro"><h2 id="map-title" tabindex="-1">Карта путешествия</h2><p>Девять глав. Один большой путь.</p></div>
+      <div class="release-countdown"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="13" r="8" stroke="currentColor" stroke-width="1.3"/><path d="M12 9v5l3 2M9 2h6m-3 0v3M5 5 3 7" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><div><span>Новая глава через</span><strong><span id="release-days">18 дней</span><span class="release-clock" id="release-clock">06:32:00</span></strong></div><span class="monthly-note">Раз<br>в месяц</span></div>
+      <div class="reading-progress-heading"><span>Прочитано глав</span><strong id="reading-count">0 из 9</strong></div>
+      <div class="reading-progress-bar" id="reading-progress-bar" role="progressbar" aria-label="Прочитано глав" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="reading-map-scene" id="reading-map-scene">
+        <img class="world-map-image" loading="lazy" decoding="async" src="assets/world-map.f2cd675f6b34.jpg" alt="Иллюстрированная карта: извилистая дорога через леса и сопки к порталу среди снежных гор" width="1024" height="2048">
+        <svg class="reading-map-art" viewBox="0 0 360 720" fill="none" aria-hidden="true"><defs><radialGradient id="map-heat-gradient"><stop stop-color="#df8a3c" stop-opacity=".65"/><stop offset="1" stop-color="#df8a3c" stop-opacity="0"/></radialGradient><linearGradient id="map-travel-gradient" x1="142" y1="650" x2="206" y2="119" gradientUnits="userSpaceOnUse"><stop stop-color="#ad5b36"/><stop offset="1" stop-color="#da924d"/></linearGradient></defs><circle class="map-heat" cx="142" cy="650" r="40" fill="url(#map-heat-gradient)" data-heat="1"/><circle class="map-heat" cx="237" cy="580" r="40" fill="url(#map-heat-gradient)" data-heat="2"/><circle class="map-heat" cx="212" cy="508" r="40" fill="url(#map-heat-gradient)" data-heat="3"/><circle class="map-heat" cx="265" cy="446" r="40" fill="url(#map-heat-gradient)" data-heat="4"/><circle class="map-heat" cx="260" cy="345" r="40" fill="url(#map-heat-gradient)" data-heat="5"/><circle class="map-heat" cx="123" cy="285" r="40" fill="url(#map-heat-gradient)" data-heat="6"/><circle class="map-heat" cx="225" cy="223" r="40" fill="url(#map-heat-gradient)" data-heat="7"/><circle class="map-heat" cx="169" cy="162" r="40" fill="url(#map-heat-gradient)" data-heat="8"/><circle class="map-heat" cx="206" cy="119" r="40" fill="url(#map-heat-gradient)" data-heat="9"/><path id="map-route" d="M142 650 C118 628 271 624 237 580 C246 555 188 532 212 508 C228 485 280 482 265 446 C246 412 302 379 260 345 C215 319 104 319 123 285 C130 264 232 250 225 223 C230 199 155 189 169 162 C176 140 210 133 206 119" stroke="#86623e" stroke-width="1.3" stroke-dasharray="2 7" stroke-linecap="round" opacity=".55"/><path id="map-travelled" d="M142 650 C118 628 271 624 237 580 C246 555 188 532 212 508 C228 485 280 482 265 446 C246 412 302 379 260 345 C215 319 104 319 123 285 C130 264 232 250 225 223 C230 199 155 189 169 162 C176 140 210 133 206 119" stroke="url(#map-travel-gradient)" stroke-width="4" stroke-linecap="round"/><g class="map-measures"><path class="map-segment" d="M142 650 C118 628 271 624 237 580"/><path class="map-segment" d="M237 580 C246 555 188 532 212 508"/><path class="map-segment" d="M212 508 C228 485 280 482 265 446"/><path class="map-segment" d="M265 446 C246 412 302 379 260 345"/><path class="map-segment" d="M260 345 C215 319 104 319 123 285"/><path class="map-segment" d="M123 285 C130 264 232 250 225 223"/><path class="map-segment" d="M225 223 C230 199 155 189 169 162"/><path class="map-segment" d="M169 162 C176 140 210 133 206 119"/></g></svg>
+        <div class="map-nodes" role="group" aria-label="Девять глав книги"><button type="button" class="map-node" data-chapter="1" style="left:39.44444%;top:90.27778%" aria-label="Глава 1"><span>1</span></button><button type="button" class="map-node" data-chapter="2" style="left:65.83333%;top:80.55556%" aria-label="Глава 2"><span>2</span></button><button type="button" class="map-node" data-chapter="3" style="left:58.88889%;top:70.55556%" aria-label="Глава 3"><span>3</span></button><button type="button" class="map-node" data-chapter="4" style="left:73.61111%;top:61.94444%" aria-label="Глава 4"><span>4</span></button><button type="button" class="map-node" data-chapter="5" style="left:72.22222%;top:47.91667%" aria-label="Глава 5"><span>5</span></button><button type="button" class="map-node" data-chapter="6" style="left:34.16667%;top:39.58333%" aria-label="Глава 6"><span>6</span></button><button type="button" class="map-node" data-chapter="7" style="left:62.50000%;top:30.97222%" aria-label="Глава 7"><span>7</span></button><button type="button" class="map-node" data-chapter="8" style="left:46.94444%;top:22.50000%" aria-label="Глава 8"><span>8</span></button><button type="button" class="map-node" data-chapter="9" style="left:57.22222%;top:16.52778%" aria-label="Глава 9"><span>9</span></button></div>
+        <div class="map-traveler" id="map-traveler" data-avatar="cloak" aria-hidden="true"><span class="avatar-art"></span><svg class="map-unknown"><use href="#star"/></svg></div>
+      </div>
+      <div class="map-legend" aria-label="Цвета прогресса"><span><i class="legend-read"></i>Пройдено</span><span><i class="legend-current"></i>Ты здесь</span><span><i class="legend-ahead"></i>Впереди</span></div>
+      <p class="map-instruction">Нажми на точку, чтобы открыть главу.</p>
+      <div class="map-current-panel"><div class="map-current-copy"><span id="map-reader-name">Твой герой</span><strong id="map-current-title">Глава 1 из 9</strong></div><svg aria-hidden="true"><use href="#book"/></svg></div>
+      <button type="button" class="primary" id="map-continue">Открыть главу 1<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <p class="map-completion-note" id="map-completion-note" role="status" aria-live="polite"></p>
+    </section>
+    <section id="journey-screen" class="riddle-screen" aria-labelledby="journey-title" hidden>
+      <button type="button" class="back" id="edit-hero"><svg style="transform:rotate(180deg)" aria-hidden="true"><use href="#arrow"/></svg>К карте</button>
+      <p class="chapter"><svg aria-hidden="true"><use href="#book"/></svg>Вспомни первую главу</p>
+      <h2 id="journey-title" tabindex="-1">Какого цвета был<br>кристалл в пещере?</h2>
+      <div class="crystal-stage" id="crystal-stage" aria-hidden="true">
+        <div class="crystal-halo"></div>
+        <svg class="riddle-crystal" viewBox="0 0 120 160" fill="none">
+          <defs><linearGradient id="crystal-body" x1="22" y1="20" x2="98" y2="146" gradientUnits="userSpaceOnUse"><stop class="crystal-light"/><stop offset="1" class="crystal-dark"/></linearGradient></defs>
+          <path d="M60 7 105 44 99 124 60 153 21 124 15 44Z" fill="url(#crystal-body)" class="crystal-shell" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M60 7 39 52 60 153 81 52 60 7Z" fill="currentColor" opacity=".15"/>
+          <path d="m15 44 24 8h42l24-8M60 7 39 52 60 153 81 52 60 7M21 124l39-25 39 25M39 52l21 47 21-47" class="crystal-facets" stroke-width="1.15" stroke-linejoin="round"/>
+          <path d="m36 40 14-21M29 56l5 31" stroke="#fffbea" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+        </svg>
+        <svg class="crystal-spark spark-one"><use href="#star"/></svg><svg class="crystal-spark spark-two"><use href="#star"/></svg><svg class="crystal-spark spark-three"><use href="#star"/></svg><svg class="crystal-spark spark-four"><use href="#star"/></svg>
+        <span class="crystal-ground"></span>
+      </div>
+      <p class="riddle-prompt" id="riddle-prompt">Вспомни его свечение и выбери ответ.</p>
+      <div class="answers" role="group" aria-label="Варианты ответа">
+        <button type="button" class="answer" data-answer="blue" aria-pressed="false"><span class="answer-swatch swatch-blue" aria-hidden="true"></span><span>Синий</span><svg class="answer-result" aria-hidden="true"><use href="#check"/></svg></button>
+        <button type="button" class="answer" data-answer="red" aria-pressed="false"><span class="answer-swatch swatch-red" aria-hidden="true"></span><span>Красный</span><svg class="answer-result" aria-hidden="true"><use href="#check"/></svg></button>
+        <button type="button" class="answer" data-answer="green" aria-pressed="false"><span class="answer-swatch swatch-green" aria-hidden="true"></span><span>Зелёный</span><svg class="answer-result" aria-hidden="true"><use href="#check"/></svg></button>
+        <button type="button" class="answer" data-answer="white" aria-pressed="false"><span class="answer-swatch swatch-white" aria-hidden="true"></span><span>Белый</span><svg class="answer-result" aria-hidden="true"><use href="#check"/></svg></button>
+      </div>
+      <div class="answer-feedback" id="answer-feedback" role="status" aria-live="polite" aria-atomic="true"><p>Один верный ответ откроет путь дальше.</p></div>
+      <button type="button" class="primary riddle-continue" id="riddle-continue" hidden disabled>Продолжить<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <p class="footer">Ответ спрятан на страницах книги</p>
+    </section>
+    <section id="next-screen" class="commitment-screen" aria-labelledby="next-title" hidden>
+      <h2 id="next-title" tabindex="-1">Готовы ли вы пройти этот путь до конца?</h2>
+      <button type="button" class="primary commitment-ready" id="commitment-ready">Готов<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </section>
+    <section id="crossroads-screen" class="crossroads-screen" aria-labelledby="crossroads-title" hidden>
+      <div class="crossroads-intro">
+        <svg class="fork-mark" viewBox="0 0 64 48" fill="none" aria-hidden="true"><path d="M32 43V28M32 28V4M32 28 12 8M32 28 52 8M12 16V8h8M44 8h8v8M27 9l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="43" r="2" fill="currentColor"/></svg>
+        <h2 id="crossroads-title" tabindex="-1">На перепутье</h2>
+        <p>Какую тайну ты хочешь раскрыть?</p>
+      </div>
+      <p class="review-note" id="path-review-note" hidden>Твой путь уже выбран. Здесь можно вернуться к нему.</p>
+      <nav class="path-choices" aria-label="Выбор пути">
+        <a href="#ending" class="path-choice" data-path="crystal" aria-labelledby="path-crystal-title" aria-describedby="path-crystal-description">
+          <span class="path-heading"><svg class="path-icon" viewBox="0 0 24 30" aria-hidden="true"><use href="#crystal"/></svg><span class="path-title" id="path-crystal-title">Происхождение кристалла</span><svg class="path-arrow" aria-hidden="true"><use href="#arrow"/></svg></span>
+          <p id="path-crystal-description">Почему он вырос в пещере, если кристаллы должны расти в людях? Почему позвал героя?</p>
+          <p class="path-direction">Это путь к раскрытию природы магии и самой находки.</p>
+        </a>
+        <a href="#ending" class="path-choice" data-path="victor" aria-labelledby="path-victor-title" aria-describedby="path-victor-description">
+          <span class="path-heading"><svg class="path-icon" viewBox="0 0 28 32" fill="none" aria-hidden="true"><path d="M10 11C8 14 3 18 3 24c0 5 5 7 11 7s11-2 11-7c0-6-5-10-7-13Z" fill="currentColor" fill-opacity=".06" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="m10 8-3-5c2-2 4-1 6 0 2-3 5-2 8 0l-3 5M9 8c3-1 7-1 10 0v3c-3 1-7 1-10 0ZM13 12l-2 7m5-7 2 6m-4-6v5m5-8c4-1 5 3 1 4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="path-title" id="path-victor-title">Тайны Виктора</span><svg class="path-arrow" aria-hidden="true"><use href="#arrow"/></svg></span>
+          <p id="path-victor-description">Откуда староста знает о пророчестве и необычном кристалле? Что он передаёт в посылке и кому?</p>
+          <p class="path-direction">Это путь к раскрытию его планов и роли героя в них.</p>
+        </a>
+        <a href="#ending" class="path-choice" data-path="tower" aria-labelledby="path-tower-title" aria-describedby="path-tower-description">
+          <span class="path-heading"><svg class="path-icon" viewBox="0 0 28 32" fill="none" aria-hidden="true"><path d="M6 30h16M8 30V12h12v18M6 12h16L14 2ZM13 18h2v5h-2Zm-1 12v-4a2 2 0 0 1 4 0v4M3 7l-2-1M25 7l2-1M14 0v-1" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="path-title" id="path-tower-title">Суть Башни света</span><svg class="path-arrow" aria-hidden="true"><use href="#arrow"/></svg></span>
+          <p id="path-tower-description">Почему людей изгоняют из-за кристаллов? Что жрецы скрывают об их появлении?</p>
+          <p class="path-direction">Это путь к проверке порядков культа и его версии истории.</p>
+        </a>
+      </nav>
+      <button type="button" class="primary review-continue" id="path-continue" hidden>Следующий этап<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </section>
+    <section id="ending-screen" class="ending-screen" aria-labelledby="ending-title" hidden>
+      <svg class="ending-star" aria-hidden="true"><use href="#star"/></svg>
+      <h2 id="ending-title" tabindex="-1">Продолжение следует…</h2>
+      <button type="button" class="primary ending-map" id="ending-map"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2Zm6-2v16m6-14v16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Вернуться к карте</button>
+    </section>
+    <noscript>Чтобы выбрать героя, включи JavaScript в браузере.</noscript>
+  </main>
+  <nav class="page-arrows" aria-label="Переходы между этапами">
+    <button type="button" class="page-arrow" id="page-back" aria-label="Назад" disabled><svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#arrow"/></svg><span>Назад</span></button>
+    <button type="button" class="page-arrow" id="page-forward" aria-label="Вперёд" disabled><span>Вперёд</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  </nav>
+  <div id="menu-scrim" class="menu-scrim" hidden></div>
+  <dialog class="site-menu" id="site-menu" aria-labelledby="menu-title">
+    <div class="menu-heading"><h2 id="menu-title">Твой путеводитель</h2><button type="button" id="menu-close" class="menu-close" aria-label="Закрыть меню"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#cross"/></svg></button></div>
+    <button type="button" id="change-character" class="menu-profile"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="1.4"/><path d="M4 21v-3a8 8 0 0 1 16 0v3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span><strong id="menu-profile-label">Изменить персонажа</strong><small>Облик и имя героя</small></span><svg class="menu-forward" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <h3 class="menu-section-title">Навигация</h3>
+    <nav class="menu-navigation" aria-label="Навигация по истории">
+      <button type="button" data-nav="map"><span>Карта путешествия</span><small>Общий прогресс</small></button>
+      <button type="button" data-nav="journey" id="nav-riddle" hidden><span>Загадка кристалла</span><small id="nav-riddle-status">Первая глава</small></button>
+      <button type="button" data-nav="crossroads" id="nav-crossroads" hidden><span>Перепутье</span><small id="nav-crossroads-status">Выбор пути</small></button>
+    </nav>
+    <p class="menu-review-hint" id="menu-review-hint">Пройденные этапы доступны для просмотра. Сохранённые ответы и путь остаются прежними.</p>
+  </dialog>
+  <button type="button" class="reset-app" id="reset-app" aria-label="Сбросить форму и начать заново" title="Сбросить форму"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Сброс</span></button>
+  <div class="sr-only" role="status" id="global-status" aria-live="polite"></div>
+  <script defer src="assets/app.3382e5bfd79b.js"></script>
+</body>
+</html>
