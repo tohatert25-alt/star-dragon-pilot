@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f2d5a5">
-  <meta name="description" content="Твой первый шаг в мир книги «Звёздный дракон». Выбери облик и имя своего героя.">
+  <meta name="description" content="Главная приложения Буквоед. Книга которая не существует — читательское приключение «Звёздный дракон».">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2365425f'/%3E%3Cpath d='m16 5 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z' fill='%23f6e5c7'/%3E%3C/svg%3E">
-  <title>Твой герой · Звёздный дракон</title>
-  <link rel="stylesheet" href="assets/app.35066b80a1a8.css">
+  <title>Главная · Буквоед</title>
+  <link rel="stylesheet" href="assets/app.3023721ac170.css">
 </head>
-<body>
+<body class="bookstore-mode">
   <div class="grain" aria-hidden="true"></div>
   <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
     <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 2.8 7.2L22 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8Z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
@@ -19,7 +19,61 @@
     <symbol id="crystal" viewBox="0 0 24 30"><path d="m12 1 10 8v14l-10 6-10-6V9Zm0 0L7 11l5 18 5-18Zm-10 8 5 2h10l5-2M2 23l10-4 10 4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </defs></svg>
-  <main class="app">
+    <main class="storefront" id="bookstore-home" aria-labelledby="storefront-title">
+    <h1 class="sr-only" id="storefront-title" tabindex="-1">Главная · Буквоед</h1>
+    <svg class="shop-symbols" aria-hidden="true"><defs>
+      <symbol id="shop-location" viewBox="0 0 48 48"><path d="m9 42-3 4h35l3-4Z" fill="#929292"/><path d="M24 3A13 13 0 0 0 11 16c0 10 13 24 13 24s13-14 13-24A13 13 0 0 0 24 3Z" fill="#ee2844"/><circle cx="24" cy="16" r="4.7" fill="white"/></symbol>
+      <symbol id="shop-gift" viewBox="0 0 48 48"><path fill="#939393" d="M8 5h37v31H8Z"/><path fill="#ed2542" d="M3 9h38v31H3Z"/><path stroke="white" stroke-width="2" d="M16 9v31M3 21h38m-14 13h8"/><path d="M16 17c-14-12-11 5 0 0 11-13 12 4 0 0Z" fill="white"/></symbol>
+      <symbol id="shop-books" viewBox="0 0 48 48"><path fill="#ef2845" d="M5 4h13v40H5Z"/><path d="M11 33c5-1 6 6-1 8 3-3 3-3 1-3-3 0-3-4 1-5Z" fill="white"/><path fill="#919191" d="M21 7h8v37h-8Zm10 1 5-2 11 36-5 2Z"/><path stroke="white" stroke-width="2" d="M21 13h8m-8 26h8"/></symbol>
+      <symbol id="shop-story" viewBox="0 0 48 48"><path fill="#939393" d="M11 7h30v35H11Z"/><path d="M5 5h27a4 4 0 0 1 4 4v31H10a5 5 0 0 0-5 4Z" fill="#ee2844"/><path d="M5 39c0-3 2-4 5-4h26v5H10c-3 0-4 1-5 3" fill="white"/><path d="M16 14c8-2 10 9-2 15 5-5 5-6 2-6-5 0-5-7 0-9Z" fill="white"/><path fill="#ee2844" d="m39 1 1.8 4.2L45 7l-4.2 1.8L39 13l-1.8-4.2L33 7l4.2-1.8Z"/></symbol>
+      <symbol id="shop-game" viewBox="0 0 48 48"><path d="M12 25c-8 2-9 12-1 18 7 6 20 2 24-6-11 4-15-9-23-12Z" fill="#929292"/><path d="M12 22c1-13 21-19 25-4l5 3-6 5-1 6c-12 5-12-12-23-10Z" fill="#ee2844"/><circle cx="28" cy="19" r="2" fill="white"/><path d="M8 13h6m-10 4h4m28 24h6" stroke="#929292" stroke-width="2"/></symbol>
+      <symbol id="shop-home" viewBox="0 0 40 40"><path d="m5 17 15-12 15 12-3 3V36H8V20Z" fill="currentColor"/><path d="M19 19c7-2 8 8-2 12 3-4 4-4 2-4-4 0-4-6 0-8Z" fill="white"/><path d="M4 10 20 0l16 10" fill="none" stroke="#3dafa5" stroke-width="2"/><circle cx="3" cy="4" r="1.3" fill="#ee2844"/><circle cx="37" cy="20" r="1.2" fill="#e2b83e"/><circle cx="5" cy="27" r="1.3" fill="#3dafa5"/><path d="m30 0 3 2m4 10 2-1" stroke="#5084bb" stroke-width="1.8"/></symbol>
+      <symbol id="shop-catalog" viewBox="0 0 40 40"><path d="m13 2 18 3-2 10-18-3Z" fill="currentColor"/><path d="m8 13 23 3 1 8-25-3Z" fill="currentColor"/><path d="M8 25c8-5 19-4 25 1l2 10H5Z" fill="currentColor"/><path d="m16 6 10 1-1 4-10-1Zm-5 10 5 1" fill="none" stroke="white" stroke-width="1.6"/></symbol>
+      <symbol id="shop-favorite" viewBox="0 0 40 40"><path d="M7 3h26v34L20 30 7 37Z" fill="currentColor"/><path d="m10 14 9 3 11-3v7l-10-3-10 3Z" fill="white"/><path d="M20 14v9" stroke="white" stroke-width="2"/></symbol>
+      <symbol id="shop-cart" viewBox="0 0 40 40"><path d="M8 13h24l3 23H5Z" fill="currentColor"/><path d="M15 13V9a5 5 0 0 1 10 0v4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 18v12m-5-9 10 6m-10 0 10-6" stroke="white" stroke-width="1.8"/><path d="m8 5-3-2m27 2 3-2" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="shop-account" viewBox="0 0 40 40"><path d="M12 3c8-3 18 0 16 8l5 9-7 4-5-2-2 6H8c0-8 5-12 10-15l-6-2-5 3-3-5 8-7Z" fill="currentColor"/><path d="M7 31c7-4 21-4 27 1v5H7Z" fill="currentColor"/><path d="m17 6 2 6-6 5m10-8 3 4-4 4" fill="none" stroke="white" stroke-width="1.4"/></symbol>
+    </defs></svg>
+    <div class="shop-hero" aria-label="Миллион идей для подарков. Для близких, друзей и коллег. Выбрать с любовью.">
+      <img class="shop-hero-image" src="assets/store-hero.458ffed79951.jpg" width="1290" height="790" alt="" fetchpriority="high">
+      <div class="shop-hero-progress" aria-hidden="true"><span></span><span class="is-current"></span><span></span><span></span></div>
+    </div>
+    <div class="shop-search-wrap" id="shop-search-wrap">
+      <div class="shop-search" aria-label="Поиск книг, демонстрационный элемент"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="2.5"/><path d="m15 15 6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><span>Найти книгу или товар</span></div>
+    </div>
+    <div class="shop-garland" aria-hidden="true"><svg viewBox="0 0 430 25" fill="none"><path d="M-10 5Q70 22 145 6T290 8T440 5" stroke="#95857d" stroke-width="1"/><g id="shop-bulbs"></g></svg></div>
+    <section class="shop-bonus" aria-labelledby="shop-bonus-title">
+      <h2 id="shop-bonus-title">Войдите, чтобы делать покупки с бонусами</h2>
+      <p>Возвращаем до 15% бонусами за покупки в интернет-магазине и магазинах сети.</p>
+      <div class="shop-bonus-primary">Войти или зарегистрироваться</div>
+      <div class="shop-bonus-secondary">Подробнее о программе</div>
+    </section>
+    <div class="shop-services" aria-label="Сервисы приложения">
+      <a class="shop-service shop-service-mvp" id="open-story" href="#hero"><svg aria-hidden="true"><use href="#shop-story"/></svg><span>Книга которая<br>не существует</span></a>
+      <div class="shop-service"><svg aria-hidden="true"><use href="#shop-location"/></svg><span>Я в магазине · Найти<br>книгу на полке</span></div>
+      <div class="shop-service"><svg aria-hidden="true"><use href="#shop-gift"/></svg><span>Купить подарочный<br>сертификат</span></div>
+      <div class="shop-service"><svg aria-hidden="true"><use href="#shop-books"/></svg><span>Найти что почитать<br>в Подборках</span></div>
+      <div class="shop-service"><svg aria-hidden="true"><use href="#shop-game"/></svg><span>Играть<br>в Букволёт</span></div>
+    </div>
+    <section class="shop-new" aria-labelledby="shop-new-title">
+      <div class="shop-section-heading"><h2 id="shop-new-title">Новинки</h2><span>Все</span></div>
+      <div class="shop-books-row">
+        <article class="shop-book"><div class="shop-cover"><img src="assets/store-cover-1.c4d467dd9cd3.jpg" alt="Обложка «Всегда возвращаясь домой»" width="400" height="600" loading="lazy"></div><p class="shop-binding">Твердая обложка</p><h3>Всегда возвращаясь домой</h3><p class="shop-author">Ле Гуин Урсула Кребер</p><p class="shop-price"><del>1 739 ₽</del><strong>1 449 ₽</strong></p><div class="shop-purchase"><span>Купить</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></div></article>
+        <article class="shop-book"><div class="shop-cover"><img src="assets/store-cover-2.c5613ed5890b.jpg" alt="Обложка «Ван-Пис. Книга 26»" width="400" height="600" loading="lazy"><span class="shop-hit">Хит <b>❜</b></span></div><p class="shop-binding">Твердая обложка</p><h3>Ван-Пис. Книга 26</h3><p class="shop-author">Ода Эйитиро</p><p class="shop-price"><del>2 039 ₽</del><strong>1 699 ₽</strong></p><div class="shop-purchase"><span>Купить</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></div></article>
+        <article class="shop-book"><div class="shop-cover"><img src="assets/store-cover-3.f0a5e8b0af9f.jpg" alt="Обложка «Сестра разлуки»" width="400" height="600" loading="lazy"></div><p class="shop-binding">Твердая обложка</p><h3>Сестра разлуки</h3><p class="shop-author">Воронова Мария</p><p class="shop-price"><del>779 ₽</del><strong>649 ₽</strong></p><div class="shop-purchase"><span>Купить</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></div></article>
+        <article class="shop-book"><div class="shop-cover"><img src="assets/store-cover-4.a33fa94b8b41.jpg" alt="Обложка «Лабиринт Монтроуза»" width="400" height="600" loading="lazy"></div><p class="shop-binding">Твердая обложка</p><h3>Лабиринт Монтроуза</h3><p class="shop-author">Латимер Кейт</p><p class="shop-price"><del>959 ₽</del><strong>799 ₽</strong></p><div class="shop-purchase"><span>Купить</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z" fill="none" stroke="currentColor" stroke-width="2"/></svg></div></article>
+      </div>
+    </section>
+    <div class="shop-bottom-nav" aria-label="Разделы приложения">
+      <div class="shop-bottom-item is-active"><svg aria-hidden="true"><use href="#shop-home"/></svg><span>Главная</span></div>
+      <div class="shop-bottom-item"><svg aria-hidden="true"><use href="#shop-catalog"/></svg><span>Каталог</span></div>
+      <div class="shop-bottom-item"><svg aria-hidden="true"><use href="#shop-favorite"/></svg><span>Избранное</span></div>
+      <div class="shop-bottom-item"><svg aria-hidden="true"><use href="#shop-cart"/></svg><span>Корзина</span></div>
+      <div class="shop-bottom-item"><svg aria-hidden="true"><use href="#shop-account"/></svg><span>Кабинет</span></div>
+    </div>
+  </main>
+
+  <main class="app" id="story-app" hidden>
+    <a class="host-home-link" href="#home"><svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#arrow"/></svg>Главная приложения</a>
     <header class="brand" aria-label="Звёздный дракон, мир за страницами">
       <div class="brand-identity"><svg class="brand-mark" viewBox="0 0 42 48" fill="none" aria-hidden="true"><path d="M30 7C15-1 2 14 6 29c3 13 19 18 29 8-11 5-22-3-20-14 1-7 6-10 11-11l-2 8 9-5-3-8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m31 25 1.8 4.7 4.7 1.8-4.7 1.8L31 38l-1.8-4.7-4.7-1.8 4.7-1.8Z" fill="currentColor"/></svg><div class="brand-title">Звёздный дракон<span>Мир за страницами</span></div></div>
       <div class="glyph-balance" aria-label="Баланс: 150 глифов" title="150 глифов"><span class="glyph-symbol" aria-hidden="true">§</span><strong>150</strong></div>
@@ -148,6 +202,7 @@
     <button type="button" id="change-character" class="menu-profile"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="1.4"/><path d="M4 21v-3a8 8 0 0 1 16 0v3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span><strong id="menu-profile-label">Изменить персонажа</strong><small>Облик и имя героя</small></span><svg class="menu-forward" aria-hidden="true"><use href="#arrow"/></svg></button>
     <h3 class="menu-section-title">Навигация</h3>
     <nav class="menu-navigation" aria-label="Навигация по истории">
+      <button type="button" data-nav="home"><span>Главная приложения</span><small>Буквоед</small></button>
       <button type="button" data-nav="map"><span>Карта путешествия</span><small>Общий прогресс</small></button>
       <button type="button" data-nav="journey" id="nav-riddle" hidden><span>Загадка кристалла</span><small id="nav-riddle-status">Первая глава</small></button>
       <button type="button" data-nav="crossroads" id="nav-crossroads" hidden><span>Перепутье</span><small id="nav-crossroads-status">Выбор пути</small></button>
@@ -156,6 +211,6 @@
   </dialog>
   <button type="button" class="reset-app" id="reset-app" aria-label="Сбросить форму и начать заново" title="Сбросить форму"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Сброс</span></button>
   <div class="sr-only" role="status" id="global-status" aria-live="polite"></div>
-  <script defer src="assets/app.25238085b4cd.js"></script>
+  <script defer src="assets/app.94af7e9fa106.js"></script>
 </body>
 </html>
